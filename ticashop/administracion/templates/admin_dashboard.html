@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block title %}Dashboard Admin{% endblock %}
+
+{% block content %}
+<h1>Bienvenido al Dashboard de Administrador {{username}}</h1>
+
+<ul>
+  <li><a href="{% url 'gestionar_usuarios' %}">Gestionar Usuarios</a></li>
+  <li><a href="{% url 'logout' %}">Cerrar sesión</a></li>
+</ul>
+{% endblock %}
